@@ -1,0 +1,4 @@
+{
+    "watch": ["*.jsx", "*.js", "*.json"],
+    "ext": "jsx,js,json"
+  }
